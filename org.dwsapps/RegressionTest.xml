@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="RegressionSuite">
+
+<parameter name="url" value="https://demowebshop.tricentis.com/"></parameter>
+<parameter name="browser" value="chrome"></parameter>
+
+	<listeners>
+		<listener
+			class-name="org.dwsapps.listenerlibrary.ListenerImplementation"></listener>
+	</listeners>
+	
+  <test thread-count="5" name="Test">
+    <classes>
+      
+      <class name="org.dwsapps.allproductstest.ProductTest"/>
+
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- RegressionSuite -->
